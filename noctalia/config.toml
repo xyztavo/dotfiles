@@ -1,0 +1,9 @@
+[shell]
+polkit_agent = true
+
+[wallpaper]
+enabled = true
+directory = "~/.config/assets/wallpapers"
+
+[wallpaper.default]
+path = "~/.config/assets/wallpapers/wall.png"
